@@ -43,7 +43,7 @@ This repository is the [archiso](https://gitlab.archlinux.org/archlinux/archiso)
 The ISO is one file of about 3.1 GiB:
 
 | | |
-|---|---|
+|
 
 | **Google Drive** (mirror) | <https://drive.google.com/file/d/1EBfFsHg2rxhtojXgOF9z-vgoghwFCJsb/view> |
 | **Checksum and signature** | [the latest release](https://github.com/sOn-Os/sOnOs/releases/latest) |
