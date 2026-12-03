@@ -44,7 +44,7 @@ The ISO is one file of about 3.1 GiB:
 
 | | |
 |---|---|
-| **SourceForge** | <https://sourceforge.net/projects/sonos/files/latest/download> |
+
 | **Google Drive** (mirror) | <https://drive.google.com/file/d/1EBfFsHg2rxhtojXgOF9z-vgoghwFCJsb/view> |
 | **Checksum and signature** | [the latest release](https://github.com/sOn-Os/sOnOs/releases/latest) |
 
